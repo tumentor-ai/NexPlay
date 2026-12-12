@@ -532,6 +532,28 @@ main {
   background: rgba(255,198,91,.07);
 }
 
+/* NEXMOTO */
+
+.game-card.nexmoto {
+  --card-glow: rgba(255,135,55,.25);
+  border-color: rgba(255,145,65,.25);
+}
+
+.game-card.nexmoto:hover {
+  border-color: rgba(255,145,65,.75);
+  box-shadow: 0 15px 45px rgba(255,120,40,.15);
+}
+
+.nexmoto .play-link {
+  color: #ff9a50;
+}
+
+.game-card.nexmoto .game-card-tag {
+  border-color: rgba(255,145,65,.3);
+  color: #ffad70;
+  background: rgba(255,135,55,.07);
+}
+
 /* ETIQUETAS Y TEXTOS */
 
 .game-card-tag {
@@ -812,7 +834,7 @@ footer strong {
       </div>
 
       <div class="game-count" id="gameCount">
-        7 juegos disponibles
+        8 juegos disponibles
       </div>
     </div>
 
@@ -924,7 +946,7 @@ footer strong {
         <span class="play-link">CONSTRUIR CIUDAD ↗</span>
       </a>
 
-      <!-- NEX TUNING 3D: NUEVO JUEGO -->
+      <!-- NEX TUNING 3D -->
 
       <a
         class="game-card nextuning"
@@ -939,6 +961,24 @@ footer strong {
           colección de vehículos en un garaje 3D.
         </p>
         <span class="play-link">PERSONALIZAR COCHE ↗</span>
+      </a>
+
+      <!-- NEXMOTO -->
+
+      <a
+        class="game-card nexmoto"
+        href="nexmoto.html"
+        data-game="nexmoto moto motocross motos acrobacias parkour saltos trucos carreras niveles vehículos"
+        aria-label="Jugar a NexMoto"
+      >
+        <span class="game-card-tag">MOTOS · ACROBACIAS 2D</span>
+        <h3>NEXMOTO</h3>
+        <p>
+          Supera circuitos de parkour en moto, ejecuta saltos y acrobacias,
+          consigue monedas y desbloquea hasta 50 motos mientras avanzas
+          por miles de niveles.
+        </p>
+        <span class="play-link">PILOTAR AHORA ↗</span>
       </a>
 
       <!-- ESPACIOS PARA FUTUROS JUEGOS -->
